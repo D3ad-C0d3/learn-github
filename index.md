@@ -88,6 +88,7 @@ For this learning exercise, always use a branch and a pull request, even if GitH
 ## What to read next
 
 - [Practice contribution and terminal steps](README.md)
+- [Pull requests, reviews, merging, and merge troubleshooting](pull-requests-and-merging.md)
 - [D3ad-C0d3 contribution guidelines](../CONTRIBUTING.md), if present in this repository
 
 As we add more lessons, link them here in the order a new contributor should read them. Suggested next lessons: GitHub account and organization access, Git and repository basics, browser-based first contribution, terminal and GitHub CLI workflow, and pull request review.
