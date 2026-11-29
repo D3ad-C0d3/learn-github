@@ -89,6 +89,7 @@ For this learning exercise, always use a branch and a pull request, even if GitH
 
 - [Practice contribution and terminal steps](README.md)
 - [Pull requests, reviews, merging, and merge troubleshooting](pull-requests-and-merging.md)
+- [Reviewing pull requests from the CLI](reviewing-pull-requests.md)
 - [D3ad-C0d3 contribution guidelines](../CONTRIBUTING.md), if present in this repository
 
 As we add more lessons, link them here in the order a new contributor should read them. Suggested next lessons: GitHub account and organization access, Git and repository basics, browser-based first contribution, terminal and GitHub CLI workflow, and pull request review.
@@ -96,4 +97,3 @@ As we add more lessons, link them here in the order a new contributor should rea
 ## Need help?
 
 If you get stuck, open an issue in this repository or ask a teammate. Include what you were trying to do and the message or screen you saw. Never post passwords, tokens, or other secrets when asking for help.
-
