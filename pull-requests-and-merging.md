@@ -34,6 +34,8 @@ gh pr create \
 
 Replace the branch names, title, and description with your own. If you run `gh pr create` without options, GitHub CLI will ask you questions interactively.
 
+For the full reviewer workflow—including approving, commenting, or requesting changes from the CLI—see [Reviewing pull requests from the CLI](reviewing-pull-requests.md).
+
 ## Find and inspect pull requests in the terminal
 
 Run these from inside the repository:
@@ -151,4 +153,3 @@ This sends the merge directly to `develop` and may be blocked by branch rules. U
 ## Ask for help safely
 
 If GitHub refuses to merge, share the PR number and the exact message shown near the merge button with a maintainer. Do not share passwords, access tokens, private keys, or other secrets.
-

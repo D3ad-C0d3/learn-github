@@ -195,4 +195,3 @@ gh pr status        # See your pull requests
 ## Keep it friendly and safe
 
 This is a learning repository. Be respectful in issues and reviews, make small changes, and ask questions. Never commit passwords, access tokens, private keys, personal data, or other secrets. Use your personal GitHub account so your contributions are credited to you.
-
