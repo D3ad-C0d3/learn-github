@@ -53,3 +53,9 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Sai: Ignore compilations and example test files
+*.out
+*.exe
+filemgmt
+*.txt
