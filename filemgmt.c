@@ -18,12 +18,21 @@ FILE *fileptr;
 int main(){
     printf("Enter File Name: ");
     fgets(filename,20,stdin); //Vulnerability? Fixed size however space ability given to a filename which might not need it
-    printf("\n\n");
-    printf("%s\n",filename);
-    printf("Enter contents of file:");
+    printf("\n");
+    printf("Enter contents of file: ");
     fgets(filecontent,100,stdin);
     fileptr = fopen(filename,"w");
     fprintf(fileptr,"%s",filecontent); //IT WORKED!!!!!! (note that its fprintf not fwritef)
     printf("\n\n");
+    fclose(fileptr); //Cant forget that
+
+    //The reading part
+    fileptr = fopen(filename,"r");
+    printf("Read of the files:\n");
+    int ch;
+    while ((ch = fgetc(fileptr)) != EOF) {
+        putchar(ch);
+    }
+    fclose(fileptr);
     return 0;
 }
